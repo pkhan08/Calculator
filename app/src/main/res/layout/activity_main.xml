@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:gravity="end"
+            android:text="0"
+            android:textColor="#000000"
+            android:textSize="48sp"
+            tools:ignore="HardcodedText" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:rowCount="5">
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/clear_all"
+                android:onClick="onClearClick"
+                android:text="@string/ac" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/percent_operator"
+                android:onClick="onOperatorClick"
+                android:text="%"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/divide_operator"
+                android:onClick="onOperatorClick"
+                android:text="/"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/multiply_operator"
+                android:onClick="onOperatorClick"
+                android:text="*"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_7"
+                android:onClick="onNumberClick"
+                android:text="7"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_8"
+                android:onClick="onNumberClick"
+                android:text="8"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_9"
+                android:onClick="onNumberClick"
+                android:text="9"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/subtract_operator"
+                android:onClick="onOperatorClick"
+                android:text="-"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_4"
+                android:onClick="onNumberClick"
+                android:text="4"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_5"
+                android:onClick="onNumberClick"
+                android:text="5"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_6"
+                android:onClick="onNumberClick"
+                android:text="6"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/add_operator"
+                android:onClick="onOperatorClick"
+                android:text="+"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_1"
+                android:onClick="onNumberClick"
+                android:text="1"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_2"
+                android:onClick="onNumberClick"
+                android:text="2"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/number_3"
+                android:onClick="onNumberClick"
+                android:text="3"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:id="@+id/btnEqual"
+                android:layout_rowSpan="2"
+                android:layout_columnWeight="1"
+                android:layout_gravity="fill"
+                android:contentDescription="@string/equals_operator"
+                android:onClick="onEqualClick"
+                android:text="="
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnSpan="2"
+                android:layout_columnWeight="2"
+                android:contentDescription="@string/number_0"
+                android:onClick="onNumberClick"
+                android:text="0"
+                tools:ignore="HardcodedText" />
+
+            <Button
+                android:layout_columnWeight="1"
+                android:contentDescription="@string/decimal_point"
+                android:onClick="onNumberClick"
+                android:text="."
+                tools:ignore="HardcodedText" />
+
+        </GridLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
