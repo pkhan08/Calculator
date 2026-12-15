@@ -5,7 +5,7 @@ Language: Java
 IDE: Android Studio
 Framework: Android SDK
 Version Control: Git & GitHUB
-
+```text
 CalculatorApp/
 │── app/
 │   ├── src/
@@ -16,13 +16,15 @@ CalculatorApp/
 │   │   │   └── AndroidManifest.xml
 │   └── build.gradle
 └── README.md
-
+```
+```text
 📸 Screenshots
 CalculatorApp/
 ├── screenshots/
 │   ├──  calculation_app.png
 │   ├── calculation_app.png
 └── README.md
+```
 Link
 <img width="1920" height="1080" alt="calculator app (1)" src="https://github.com/user-attachments/assets/19d27361-49a1-4076-88fb-44475ae18f04" />
 <img width="1920" height="1080" alt="calculator app (2)" src="https://github.com/user-attachments/assets/c3a54c6f-2568-47bc-af89-d86d0d5af183" />
